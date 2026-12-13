@@ -16,6 +16,12 @@ resolution-markers = [
     "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'linux' and sys_platform != 'win32'",
 ]
 
+[manifest]
+members = [
+    "2110573-pattern-recognition",
+    "gcn-elliptic-dataset",
+]
+
 [[package]]
 name = "2110573-pattern-recognition"
 version = "0.1.0"
@@ -1313,6 +1319,11 @@ wheels = [
 http = [
     { name = "aiohttp" },
 ]
+
+[[package]]
+name = "gcn-elliptic-dataset"
+version = "0.1.0"
+source = { virtual = "final-project/reference/GCN_Elliptic_dataset" }
 
 [[package]]
 name = "gdown"
